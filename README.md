@@ -5,7 +5,7 @@
 ### 1. Download 
 
 ```bash
-git clone https://github.com/6hax/ResolutionChanger.git
+git clone https://github.com/vzew/ResolutionChanger.git
 ```
 ### 2. Build and Execute
 
@@ -13,5 +13,5 @@ git clone https://github.com/6hax/ResolutionChanger.git
 bash build.sh
 ```
 ---
-[by hax (:](https://github.com/i1lo)
+[by hax (:](https://github.com/vzew)
 
